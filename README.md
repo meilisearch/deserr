@@ -51,7 +51,7 @@ routes.
 Please, if you think there is a bug in this lib or would like a new feature,
 open an issue or a discussion.
 If you would like to chat more directly with us, you can join us on discord
-at https://discord.com/invite/meilisearch
+at https://discord.meilisearch.com
 
 #### The logo
 The logo was graciously offered and crafted by @irevoire 's sister after a lot of back and forth.
